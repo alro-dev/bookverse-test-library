@@ -1,0 +1,26 @@
+{
+  "info": {
+    "name": "BookVerse API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Books",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/books" }
+      }
+    },
+    {
+      "name": "Submit Review",
+      "request": {
+        "method": "POST",
+        "url": { "raw": "http://localhost:3000/reviews" },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"bookId\": 1, \"review\": \"Great read!\" }"
+        }
+      }
+    }
+  ]
+}
